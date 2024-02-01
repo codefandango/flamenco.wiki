@@ -2,18 +2,25 @@ Welcome to the Flamenco wiki.
 
 Flamenco is a highly configurable survey and reporting solution built on top of Umbraco 13. It's in its infancy, but this wiki is for design documentation only. Issues and Projects will be used to track progress, while end user documentation will be available on Github Pages when the time comes. This project is released under the MIT license. 
 
-# Survey
+# Development Processes
+
+* [Environment Setup]
+* [Contributing Guidelines]
+
+# Design
+
+## Survey
 
 * Coming Soon
 
-# Back Office Extensions
+## Back Office Extensions
 
 * Coming Soon
 
-# Reporting
+## Reporting
 
 * Coming Soon
 
-# Miscellaneous
+## Miscellaneous
 
 * Coming Soon
