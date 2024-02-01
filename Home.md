@@ -4,8 +4,8 @@ Flamenco is a highly configurable survey and reporting solution built on top of 
 
 # Development Processes
 
-* [Environment Setup]()
-* [Contributing Guidelines]()
+* [Environment Setup](Environment Setup)
+* [Contributing Guidelines](Contributing Guidelines)
 
 # Design
 
