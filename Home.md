@@ -10,7 +10,17 @@ Flamenco is a highly configurable survey and reporting solution built on top of 
 
 ## Survey
 
-* Coming Soon
+The Survey components will be the first to be written. 
+
+* Question Configuration
+  * Satisfaction Question
+  * Free Text Question
+  * Options Question
+  * Ranking Question
+  * Numeric Slider Question
+  * Flow and Access Control
+* Database Design
+* Survey Front End
 
 ## Back Office Extensions
 
